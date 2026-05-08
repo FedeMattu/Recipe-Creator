@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html, body, #root, main, section {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    color: black !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-container {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 24px !important;
+    margin: 0 !important;
+    background: white !important;
+    color: black !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 100vh !important;
+  }
+
+  .print-container img {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+}
